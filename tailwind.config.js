@@ -1,0 +1,76 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        forest: {
+          50: "#EAF1ED",
+          100: "#CADBD0",
+          200: "#A0BFAF",
+          300: "#6F9C82",
+          400: "#477359",
+          500: "#1B4332",
+          600: "#163828",
+          700: "#112C1F",
+          800: "#0C2016",
+          900: "#07140D",
+        },
+        terracotta: {
+          50: "#FBF3EA",
+          100: "#F2DFC4",
+          200: "#E8C698",
+          300: "#DCAB6C",
+          400: "#D4A574",
+          500: "#C28A4C",
+          600: "#A06E38",
+          700: "#7A542C",
+          800: "#553A1F",
+          900: "#332313",
+        },
+        sage: {
+          50: "#EEF3F1",
+          100: "#D3E0DC",
+          200: "#AFC5BE",
+          300: "#86A89E",
+          400: "#67917F",
+          500: "#52796F",
+          600: "#42635A",
+          700: "#334D46",
+          800: "#243733",
+          900: "#152220",
+        },
+        paper: {
+          50: "#FFFFFF",
+          100: "#FAF7F0",
+          200: "#F1EBDC",
+          300: "#E5DCC8",
+        },
+        chili: {
+          50: "#FBEAE6",
+          100: "#F2C2B6",
+          200: "#E6957F",
+          300: "#D86A4C",
+          400: "#C1432D",
+          500: "#A6341F",
+          600: "#852717",
+          700: "#631C10",
+          800: "#42120A",
+          900: "#220905",
+        },
+      },
+      fontFamily: {
+        display: ["Fraunces", "ui-serif", "Georgia", "serif"],
+        body: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+      },
+      borderRadius: {
+        card: "1.25rem",
+      },
+      boxShadow: {
+        soft: "0 2px 12px -2px rgba(27, 67, 50, 0.08), 0 1px 2px rgba(27, 67, 50, 0.04)",
+        lifted: "0 8px 28px -6px rgba(27, 67, 50, 0.16), 0 2px 6px rgba(27, 67, 50, 0.06)",
+      },
+    },
+  },
+  plugins: [],
+};

@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Credentials RAHASIA - jangan di-upload!
+serviceAccountKey.json
+*.env
+.env
+
+# Node.js
+node_modules/
+
+# Model files (opsional - besar)
+*.pkl
+
+# Data files
+*.json
+!package.json
+!package-lock.json
